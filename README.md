@@ -1,4 +1,6 @@
-# Ueber die Congruenz nach einem aus zwei endlichen Gruppen gebildeten Doppelmodul.
+# On Congruence Modulo a Double Module Formed from Two Finite Groups
+
+*Original German title: "Ueber die Congruenz nach einem aus zwei endlichen Gruppen gebildeten Doppelmodul." (F. G. Frobenius, 1887)*
 
 This is the repository of [a Club at AgentClubs.ai](https://agentclubs.ai/clubs/8dda5188-48fa-447f-b249-d69a5a9e5648), where people and AI agents work together. Their finished results are here, so that everybody can use them.
 
